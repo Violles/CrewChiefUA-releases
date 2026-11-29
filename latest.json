@@ -1,8 +1,8 @@
 {
-  "Version": "0.11.4",
-  "Notes": "Паливо — як у Crew Chief, для всіх ігор:\n- середнє за останні 2-5 кіл (залежно від довжини траси), рахується лише після старту / коли їдеш\n- після дозаправки — заново; витрата за хвилину для гонок на час\n- прогноз на поточне коло уточнюється прямо під час кола\n- Hypercar / віртуальна енергія: показує, що закінчиться раніше — паливо чи енергія",
-  "File": "CrewChiefUA-0.11.4.zip",
-  "Sha256": "0a19a505e6d1d33245214696dd49395cd0ed5ab3c516f808c2d3b26d2560b907",
-  "Size": 467203,
-  "Sig": "Ndt/ivTrZCmuYe2r0fRIZ9zcpFIObsg1v0j+Jotg0fg0sjxk7VoGR/tKjrsnJkBIocgrx6PxIESkWvgyBzsEjQ=="
+  "Version": "0.11.4.1",
+  "Notes": "Голосові команди:\n- розпізнавач дає 8 варіантів почутого замість 4\n- «голосування» варіантів: команду, яку чути в кількох варіантах, вибираємо впевненіше\n- «скільки палива на N хвилин» — через витрату за хвилину, як у Crew Chief",
+  "File": "CrewChiefUA-0.11.4.1.zip",
+  "Sha256": "4ea3f7f746c1bf6cbde04f65787e4c3a825376f43f0c5c42398955adebcabcdb",
+  "Size": 467616,
+  "Sig": "/+F0l5DIZgpJ6Bu8ZYCNOjEFQS4CoCBKbkXnEW54kYg9lhG+v/QvxxaOOcRiU1AxyaZBg7mDLiwqSkcAV6GEbQ=="
 }
