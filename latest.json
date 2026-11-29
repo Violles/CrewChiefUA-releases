@@ -1,8 +1,8 @@
 {
-  "Version": "0.11.4.1",
-  "Notes": "Голосові команди:\n- розпізнавач дає 8 варіантів почутого замість 4\n- «голосування» варіантів: команду, яку чути в кількох варіантах, вибираємо впевненіше\n- «скільки палива на N хвилин» — через витрату за хвилину, як у Crew Chief",
-  "File": "CrewChiefUA-0.11.4.1.zip",
-  "Sha256": "4ea3f7f746c1bf6cbde04f65787e4c3a825376f43f0c5c42398955adebcabcdb",
-  "Size": 467616,
-  "Sig": "/+F0l5DIZgpJ6Bu8ZYCNOjEFQS4CoCBKbkXnEW54kYg9lhG+v/QvxxaOOcRiU1AxyaZBg7mDLiwqSkcAV6GEbQ=="
+  "Version": "0.11.4.2",
+  "Notes": "- LMU: модель пошкоджень — справжня підвіска й аеродинаміка з гри, заднє антикрило замість «дифузора», чіткіші зони кузова\n- ACC: правильний баланс гальм (BB) для GT2, Honda NSX Evo і Ford Mustang\n- Голосовий помічник: після завантаження й вимкнення пам'ять повертається Windows, у журналі видно, скільки займає модель\n- Кнопки «Оновити» біля «Перевірити оновлення»",
+  "File": "CrewChiefUA-0.11.4.2.zip",
+  "Sha256": "fe9d8be36d0dbd413441bf0609ea5b433bacf81bbb72e7a22f91207e95d0363e",
+  "Size": 469294,
+  "Sig": "QCvqGhdJKlVgm7uCdzaWzwefgYfJ0j5rOtCrNgyYzAxJeUOQm6q2wi2CiyRH0g8B4Tpvn/+For+oNg3XizxhtA=="
 }
