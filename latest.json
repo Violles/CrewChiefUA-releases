@@ -1,8 +1,8 @@
 {
-  "Version": "0.12.1.18",
-  "Notes": "• HUD більше не лишається на екрані після закриття гри\n• Журнал минулого запуску зберігається як «журнал_попередній.txt»",
-  "File": "CrewChiefUA-0.12.1.18.zip",
-  "Sha256": "1f80e16664fc897939fc3e252837b9ea7701086b44c227877391e4556f1ac082",
-  "Size": 1033314,
-  "Sig": "CXEeDmL7Yp33clGcXcY7Dm7cUcWxRMc8UPRdJYxB6BWHyyI+ovJQpgTA1AwscMKl5axABK4G7jrCK8HRB9Hnyg=="
+  "Version": "0.12.1.19",
+  "Notes": "• «Повідомити»: до звіту можна додати до 3 картинок — фото з файлу, знімок екрана (через 5 с, щоб встигнути перейти в гру) або картинку з буфера обміну (Win+Shift+S)",
+  "File": "CrewChiefUA-0.12.1.19.zip",
+  "Sha256": "c81db8da2dc4a6097c9a8500a0ebcb2504adf868cb3d807e40f32f5944b9b109",
+  "Size": 1038886,
+  "Sig": "Q0n1jJ8FNG9/8aNOl6CHJlCZMHjcSyLcAI1T+8ZmIj616vAQzMiqOC2yNnvb5dYRMIteojys6fAGaSy6hRE/Hg=="
 }
