@@ -1,8 +1,8 @@
 {
-  "Version": "0.12.1.19",
-  "Notes": "• «Повідомити»: до звіту можна додати до 3 картинок — фото з файлу, знімок екрана (через 5 с, щоб встигнути перейти в гру) або картинку з буфера обміну (Win+Shift+S)",
-  "File": "CrewChiefUA-0.12.1.19.zip",
-  "Sha256": "c81db8da2dc4a6097c9a8500a0ebcb2504adf868cb3d807e40f32f5944b9b109",
-  "Size": 1038886,
-  "Sig": "Q0n1jJ8FNG9/8aNOl6CHJlCZMHjcSyLcAI1T+8ZmIj616vAQzMiqOC2yNnvb5dYRMIteojys6fAGaSy6hRE/Hg=="
+  "Version": "0.12.1.20",
+  "Notes": "• LMU: температура шин — як у грі (внутрішній шар гуми по трьох зонах); шини більше не «світяться синім», коли працюють\n• «Повідомити»: якщо звіт не надіслався, його можна надіслати ще раз",
+  "File": "CrewChiefUA-0.12.1.20.zip",
+  "Sha256": "54abd4af5fecf9d2f9376e002530305e002d81088b2a73a250f555fdbfcc86a4",
+  "Size": 1039123,
+  "Sig": "HGeA+f3+ETOzMTHa9K4koBg6PqsM+BgHK81bKrgsf1mjcxVr2KO6QGTmxYp53aNRI/+YPJ6HJRvdOPugJHl5dg=="
 }
