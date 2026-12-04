@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.26",
-  "Notes": "• Деш: прибрано стартові вогні (у RaceRoom після старту ціле перше коло горіли 5 зелених смужок)\n• Стартові вогні тепер на LED-прапорі: 1–5 червоних, зелений — 3 секунди після старту",
-  "File": "CrewChiefUA-0.12.1.26.zip",
-  "Sha256": "69dd669e926e6319ec3ea3157a3dd09ed6f5322ffe5d2aeae5dcd29acd79ffa3",
-  "Size": 1044781,
-  "Sig": "rsod+16gEoC4tDKSsvi8i19uc7fKBmbl/CKw3wl6rRP13k1Y1LIoz0t4H0no7kv62FNCkiiuYvxRycUojYR1nA==",
+  "Version": "0.12.1.28",
+  "Notes": "• Профілі ігор: окреме розміщення вікон HUD для ACC, AC, LMU і RaceRoom (перемикається само, щойно гра запущена)\n• Одиниці для кожної гри: тиск у шинах (як у грі / psi / кПа / бар), температура (°C/°F), швидкість (км/год, миль/год) — HUD → «Профілі ігор»\n• Режим розміщення: сітка на весь екран; відпущене вікно прилипає до кроку 10 px\n• Радар: машина поруч більше не «налазить» на вашу",
+  "File": "CrewChiefUA-0.12.1.28.zip",
+  "Sha256": "02708b86547df3056b5c0ef582ae439ae85c7a4b2300621a75a755a5b810ddbd",
+  "Size": 1047237,
+  "Sig": "cRMCDGTp2ZnsKGZNbJuRmVYGah6Kk2VBNq8WpwflYnsRjCZnHMUnNohB7jFS9AIH5ZLPfzE6g6gO+JBpir+XEg==",
   "Dev": false,
   "Testers": []
 }
