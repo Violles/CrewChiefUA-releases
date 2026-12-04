@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.25",
-  "Notes": "• RaceRoom: марка авто в таблицях (Mazda, VW, Hyundai та інші — раніше показувалась порожньою)\n• Релатів: розриви в часі «як на хронометражі» — не плавають на швидких і повільних ділянках\n• RaceRoom: машини на радарі й міні-карті рухаються плавно (без смикання)\n• RaceRoom: журнал інцидентів — межі траси, удари, штрафи; без «заведи двигун» після зламаного двигуна\n• Інциденти: перегляд раніше записаних сесій (список «Сесія»)",
-  "File": "CrewChiefUA-0.12.1.25.zip",
-  "Sha256": "b988d7a19de7f13520f869f41cd389332c63dcf8b908db8785463e6eecaf4c28",
-  "Size": 1044726,
-  "Sig": "JlYm0x6FT3ushv/DmXNPZ5PlinRqJwe1bFZycIgIRbrMJK1WrmTLZzh8H9T/E6qu4MRymxlOzXjLDEH+PLLLAw==",
+  "Version": "0.12.1.26",
+  "Notes": "• Деш: прибрано стартові вогні (у RaceRoom після старту ціле перше коло горіли 5 зелених смужок)\n• Стартові вогні тепер на LED-прапорі: 1–5 червоних, зелений — 3 секунди після старту",
+  "File": "CrewChiefUA-0.12.1.26.zip",
+  "Sha256": "69dd669e926e6319ec3ea3157a3dd09ed6f5322ffe5d2aeae5dcd29acd79ffa3",
+  "Size": 1044781,
+  "Sig": "rsod+16gEoC4tDKSsvi8i19uc7fKBmbl/CKw3wl6rRP13k1Y1LIoz0t4H0no7kv62FNCkiiuYvxRycUojYR1nA==",
   "Dev": false,
   "Testers": []
 }
