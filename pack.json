@@ -1759,7 +1759,7 @@
     },
     {
       "Version": 4,
-      "Notes": "Оновлення голосового паку 4",
+      "Notes": "Оновлення субтитрів та оновлення сповіщень про шини та гальма",
       "Parts": [
         {
           "File": "voicepack-4-1.zip",
@@ -2176,7 +2176,7 @@
         "voice/tyre_monitor/you_need_more_positive_camber_on_rears/subtitles.csv"
       ],
       "Changed": 1734,
-      "Sig": "ITLvBLtqMCjXmdm6+9G9x8oeN/2OPvWe73z1qK1T/L9RMmArfOJ4Ke+euQRSfkWld+VzwTq+wcHUrQTgqExHcg==",
+      "Sig": "ia7P4h1PEQpBOFSgaseYkYwwA90B+UQrYpXSkWMm4souvCaG1wADSDXr3JKAO/7RtIGVEXCkrvvgYFPgYXeNpw==",
       "Size": 7278689
     }
   ],
