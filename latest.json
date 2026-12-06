@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.39",
-  "Notes": "• Радар у RaceRoom: тремтіння прибрано остаточно — позиції суперників і ваша тепер беруться з одного знімка гри (раніше ваша — з фізики, на мить з іншого моменту)\n• ACC: карта траси одразу точна — з лінії ботів самої гри (AC2\\Content\\Cache\\<траса>\\fastlane.ai), прив'язується після 1–2 кіл",
-  "File": "CrewChiefUA-0.12.1.39.zip",
-  "Sha256": "9979f06de9df48597d13528b5d4e273bc5df87509cf97c425ac183728bb30d27",
-  "Size": 1076641,
-  "Sig": "QcK1JGuD+9dvTQACMqf0caXX818Xcu7C8udwpxTAffq1tBEciiFgMZthtBHt4mImiCqnAn9/bIczSS8h81YilQ==",
+  "Version": "0.12.1.40",
+  "Notes": "• Аналіз кіл: до трьох кіл одночасно — своє і будь-які з таблиці лідерів («+ аналіз» у рядку, «+ Моє коло»). Перше коло — еталон (клік по назві іншого робить еталоном його); на карті їдуть усі три машинки, графіки й таблиця поворотів показують різницю кожного з еталоном",
+  "File": "CrewChiefUA-0.12.1.40.zip",
+  "Sha256": "76f076a0bebebe6777ab7362590218f5435a40f03b233bf557e7d8663caa3146",
+  "Size": 1078198,
+  "Sig": "66XbFtjUlNKRWaCVrrp9QvZK2oU/WgzjZJyMDFZ8SOW2gN5tO9rleBTgrwp6fNMbiyotgHzK8UaThT7BmFA9Sw==",
   "Dev": false,
   "Testers": []
 }
