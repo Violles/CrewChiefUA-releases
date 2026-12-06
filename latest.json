@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.37",
-  "Notes": "• Радар у RaceRoom: суперники поруч більше не смикаються — гра оновлює їхні позиції нерівно, тепер програма їх рівно згладжує (ривок між кадрами в 8–9 разів менший)",
-  "File": "CrewChiefUA-0.12.1.37.zip",
-  "Sha256": "2182e7f6628793ac599133746ffc3a83ad59ed7beb06cfd7e68a0ce124f8921c",
-  "Size": 1075308,
-  "Sig": "83nGKht/hIKRnyYxltNPyL2uTrB0LWM60t7IAxncZpLpwbLmQ53aTzWpHboMsc/brEwyLhyvI1Al9fah0Lxu3A==",
+  "Version": "0.12.1.39",
+  "Notes": "• Радар у RaceRoom: тремтіння прибрано остаточно — позиції суперників і ваша тепер беруться з одного знімка гри (раніше ваша — з фізики, на мить з іншого моменту)\n• ACC: карта траси одразу точна — з лінії ботів самої гри (AC2\\Content\\Cache\\<траса>\\fastlane.ai), прив'язується після 1–2 кіл",
+  "File": "CrewChiefUA-0.12.1.39.zip",
+  "Sha256": "9979f06de9df48597d13528b5d4e273bc5df87509cf97c425ac183728bb30d27",
+  "Size": 1076641,
+  "Sig": "QcK1JGuD+9dvTQACMqf0caXX818Xcu7C8udwpxTAffq1tBEciiFgMZthtBHt4mImiCqnAn9/bIczSS8h81YilQ==",
   "Dev": false,
   "Testers": []
 }
