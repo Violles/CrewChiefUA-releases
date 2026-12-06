@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.28",
-  "Notes": "• Профілі ігор: окреме розміщення вікон HUD для ACC, AC, LMU і RaceRoom (перемикається само, щойно гра запущена)\n• Одиниці для кожної гри: тиск у шинах (як у грі / psi / кПа / бар), температура (°C/°F), швидкість (км/год, миль/год) — HUD → «Профілі ігор»\n• Режим розміщення: сітка на весь екран; відпущене вікно прилипає до кроку 10 px\n• Радар: машина поруч більше не «налазить» на вашу",
-  "File": "CrewChiefUA-0.12.1.28.zip",
-  "Sha256": "02708b86547df3056b5c0ef582ae439ae85c7a4b2300621a75a755a5b810ddbd",
-  "Size": 1047237,
-  "Sig": "cRMCDGTp2ZnsKGZNbJuRmVYGah6Kk2VBNq8WpwflYnsRjCZnHMUnNohB7jFS9AIH5ZLPfzE6g6gO+JBpir+XEg==",
+  "Version": "0.12.1.29",
+  "Notes": "• LMU: «пошкодження шини» більше не звучить після спіну чи юзу — поріг піднято (пляма на гумі ≠ пошкоджене колесо). Прокол, як і раніше, повідомляється окремо",
+  "File": "CrewChiefUA-0.12.1.29.zip",
+  "Sha256": "4a288176f64757464b2d8a235712cad905d77297f63605c9c0c2681a25981ed4",
+  "Size": 1047227,
+  "Sig": "8hGhqgMYZsUzVixLvIf5BH7pahfgmgPehauHCUcMUXTGtRlHC6wh6zYoOexQZOOnj965jNWHG5CKt3McruROpw==",
   "Dev": false,
   "Testers": []
 }
