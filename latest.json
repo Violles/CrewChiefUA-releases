@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.36",
-  "Notes": "• Радар у Le Mans Ultimate: суперники поруч більше не тремтять — гра дає позиції інших машин на кілька мілісекунд раніше чи пізніше за вашу, тепер програма зводить їх до одного моменту (тремтіння менше в ~35 разів)",
-  "File": "CrewChiefUA-0.12.1.36.zip",
-  "Sha256": "5351d5fcbbd8033e5efc614f82185b4477303ac08e1244a80a50176a66ef93e0",
-  "Size": 1075263,
-  "Sig": "teaIYFph8F4DouDttLCT3BdMKgnX7zRfgYxOrw7mUnfE5EvDtJ4bZ6yKaUvJEOUWEQG4TTBnXPkZlQLwWOwIiQ==",
+  "Version": "0.12.1.37",
+  "Notes": "• Радар у RaceRoom: суперники поруч більше не смикаються — гра оновлює їхні позиції нерівно, тепер програма їх рівно згладжує (ривок між кадрами в 8–9 разів менший)",
+  "File": "CrewChiefUA-0.12.1.37.zip",
+  "Sha256": "2182e7f6628793ac599133746ffc3a83ad59ed7beb06cfd7e68a0ce124f8921c",
+  "Size": 1075308,
+  "Sig": "83nGKht/hIKRnyYxltNPyL2uTrB0LWM60t7IAxncZpLpwbLmQ53aTzWpHboMsc/brEwyLhyvI1Al9fah0Lxu3A==",
   "Dev": false,
   "Testers": []
 }
