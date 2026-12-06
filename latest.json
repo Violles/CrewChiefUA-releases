@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.35",
-  "Notes": "• Радар: суперники знову рівні — прогноз позиції тепер працює лише там, де гра оновлює суперників рідше за вас (AC, LMU онлайн), і рахується до моменту вашої позиції; в ACC і LMU офлайн — як є, без тремтіння\n• Міні-карта: суперники їдуть рівно, без ривків і без відставання",
-  "File": "CrewChiefUA-0.12.1.35.zip",
-  "Sha256": "d4a305a7f34616259412bc077d4fdc251e59c5d63312cc96030c138bb32ae815",
-  "Size": 1075096,
-  "Sig": "EhQOYzUZxsEh6gFjtwsBCw1xNbisYYqTsQNmBdDyyc70x0zH1AS4FjYU08dUnpL6nLco62MC7G48y8qIYE9uqQ==",
+  "Version": "0.12.1.36",
+  "Notes": "• Радар у Le Mans Ultimate: суперники поруч більше не тремтять — гра дає позиції інших машин на кілька мілісекунд раніше чи пізніше за вашу, тепер програма зводить їх до одного моменту (тремтіння менше в ~35 разів)",
+  "File": "CrewChiefUA-0.12.1.36.zip",
+  "Sha256": "5351d5fcbbd8033e5efc614f82185b4477303ac08e1244a80a50176a66ef93e0",
+  "Size": 1075263,
+  "Sig": "teaIYFph8F4DouDttLCT3BdMKgnX7zRfgYxOrw7mUnfE5EvDtJ4bZ6yKaUvJEOUWEQG4TTBnXPkZlQLwWOwIiQ==",
   "Dev": false,
   "Testers": []
 }
