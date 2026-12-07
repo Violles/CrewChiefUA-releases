@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.43",
+  "Version": "0.12.1.45",
   "Notes": "• Сторінки програми тепер на всю ширину вікна — на великому екрані немає порожнього місця праворуч\n• Аналіз кіл: карта й графіки більшають разом із вікном; текст під аналізом більше не налазить на графіки",
-  "File": "CrewChiefUA-0.12.1.43.zip",
-  "Sha256": "0b5090a4691e69005018bd416a663f49e3f61f48c210b4823d9379c413b293dd",
-  "Size": 1095296,
-  "Sig": "UdDFUC8WcS84Nvw5pyPjRmIQjs87JtA6Jj+9RinsD7ERF4+OMWoGLkbqFy+/owMjNYQPsAUWTC4cFdKVDKR47g==",
+  "File": "CrewChiefUA-0.12.1.45.zip",
+  "Sha256": "8b17322d7261be7f19aed1815eaa6833d30fd2c07a67a51f8e3eaa354f0b4fa3",
+  "Size": 1095307,
+  "Sig": "oZm9E3zM0axE2vrcxFDz3844XoV39wtoxxxNEj5hyzyguoW15Wfpkz6PIGacNHtWLZQlPooNtJL3hYQ149sGJQ==",
   "Dev": false,
   "Testers": []
 }
