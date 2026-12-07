@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.48",
-  "Notes": "• Аналіз кіл: машина в стилі GT3 (капот зі сплітером, розширені крила, кабіна, дзеркала, заднє антикрило), розмір — як раніше, видно траєкторію\n• Аналіз кіл: ще плавніше відтворення — кадри в такт оновленню екрана, повна сторінка під час відтворення майже не перемальовується",
-  "File": "CrewChiefUA-0.12.1.48.zip",
-  "Sha256": "83606d2cf929cbc8b01a8dda6a3a156551b4bfad6da63b313ebad7f47d9a2f37",
-  "Size": 1101516,
-  "Sig": "CX2500m167rnakup9/NC6OIlsvAEE4rlmZCdBCeCNZZRnq3aOgAnz6jO6OwlUXGrJNXC6HwEXJHPvMKKGdqBiQ==",
+  "Version": "0.12.1.49",
+  "Notes": "• Педалі: своє кермо — програма тепер бачить картинки в папці керм (раніше список через помилку завжди був порожній)\n• Логотипи марок: нові файли в папці logos підхоплюються без перезапуску",
+  "File": "CrewChiefUA-0.12.1.49.zip",
+  "Sha256": "8dec456e3eaebe24bd2ea778da261537f35bb039ff333a200e4688ff04856ea2",
+  "Size": 1101511,
+  "Sig": "4n5sRduDo/CX3pxwcAvbsOp1vWOq4+OHXbv2/7W5WpSjq3dYgtq2F3FYYbX/mnuD1J/O+5lPQboQDIdz3haJrA==",
   "Dev": false,
   "Testers": []
 }
