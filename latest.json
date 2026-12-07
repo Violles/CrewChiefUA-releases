@@ -1,10 +1,10 @@
 {
-  "Version": "0.12.1.47",
-  "Notes": "• Педалі: своє кермо — тепер підходять PNG будь-якого виду, а також JPG, BMP і GIF; великі картинки зменшуються самі\n• Педалі: якщо файл керма не вдалося прочитати, у налаштуваннях з'являється підказка (раніше тихо малювалось кругле кермо)\n• Картинки керм шукаються в %AppData%\\CrewChiefUA\\wheels і в папці wheels поруч із програмою",
-  "File": "CrewChiefUA-0.12.1.47.zip",
-  "Sha256": "e15e770adc604944eaee72be57ed12c30546be53e48d0a249230d32c970bf5ce",
-  "Size": 1101129,
-  "Sig": "Fp//AmFDEpposJEoWI+YsVnZVYRs2g/OPYL98MiqVWjdx5SDtB0WxmcXoXeImjMcUJEZqy4g9L4/LKF1cDTDCw==",
+  "Version": "0.12.1.48",
+  "Notes": "• Аналіз кіл: машина в стилі GT3 (капот зі сплітером, розширені крила, кабіна, дзеркала, заднє антикрило), розмір — як раніше, видно траєкторію\n• Аналіз кіл: ще плавніше відтворення — кадри в такт оновленню екрана, повна сторінка під час відтворення майже не перемальовується",
+  "File": "CrewChiefUA-0.12.1.48.zip",
+  "Sha256": "83606d2cf929cbc8b01a8dda6a3a156551b4bfad6da63b313ebad7f47d9a2f37",
+  "Size": 1101516,
+  "Sig": "CX2500m167rnakup9/NC6OIlsvAEE4rlmZCdBCeCNZZRnq3aOgAnz6jO6OwlUXGrJNXC6HwEXJHPvMKKGdqBiQ==",
   "Dev": false,
   "Testers": []
 }
