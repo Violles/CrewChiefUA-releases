@@ -1,10 +1,10 @@
 {
-  "Version": "0.13.3.4",
-  "Notes": "• LMU: спотер знову чути — машини поруч він помічає одразу після зеленого (раніше часто мовчав)\n• Спотер на старті: машина, що вже поруч із формейшн-кола, звучить як «зліва/справа»",
-  "File": "CrewChiefUA-0.13.3.4-dev.zip",
-  "Sha256": "1c37cd6c2f246d083642fc2dc8f9fba54539849287966bcfd891fb9e27d0fa21",
-  "Size": 1169822,
-  "Sig": "AfiItdQAiV5abFI+YGeSGbPh7oQwt3tUpv84EKwtBBp27jtfMo41XVHvMHEyPxOeN5zox5u1CU6Bn6dGbND2BQ==",
+  "Version": "0.13.3.5",
+  "Notes": "• LMU: інженер знову каже про зрізання на кожне порушення — і тоді, коли гра дала лише частку штрафного бала",
+  "File": "CrewChiefUA-0.13.3.5-dev.zip",
+  "Sha256": "545ce3e5e4b99f663b54e87cda8a3bb453d6d3b5c5b559c4ae73dcbb6f803fcf",
+  "Size": 1169895,
+  "Sig": "AeEg8rRWAyuzYa1GxpshhQ6LOVmudwwfzAHN3WOmsqgh3GeWI9X0yyj8jlMCaQPc6OLjpY5uM9EXY74HG246aw==",
   "Dev": true,
   "Testers": [
     "814f41d7868f9c07",
