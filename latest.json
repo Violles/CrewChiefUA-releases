@@ -1,10 +1,10 @@
 {
-  "Version": "0.13.3.3",
-  "Notes": "• LMU: фрази про пошкодження тепер відповідають рівням у HUD (легкі / середні / важкі) — після легкого удару більше немає «забагато пошкоджень» чи «все, кінець»\n• LMU: «кінець» лише коли помер двигун; порада їхати в бокс — лише при важких пошкодженнях",
-  "File": "CrewChiefUA-0.13.3.3.zip",
-  "Sha256": "a8af7eab01382576e145d01bdd422e86fb875cd117098f9ef0f3707e57602202",
-  "Size": 1169002,
-  "Sig": "BGbju73y4KyupymyiJfDgSsCSgzjGafYFSxREUbDI2y2g0x+DVfDOteFGqXB4vokzt/RGogf5X+8wXztPSLdvg==",
+  "Version": "0.13.3.4",
+  "Notes": "• LMU: спотер знову чути — машини поруч він помічає одразу після зеленого (раніше часто мовчав)\n• Спотер на старті: машина, що вже поруч із формейшн-кола, звучить як «зліва/справа»",
+  "File": "CrewChiefUA-0.13.3.4.zip",
+  "Sha256": "1c37cd6c2f246d083642fc2dc8f9fba54539849287966bcfd891fb9e27d0fa21",
+  "Size": 1169822,
+  "Sig": "wlu3kQ15UTANeeD38pEVOaFkyeCNBZm2geocgWZ6nPHE8YBTrwAi9GD8cn1QvrbyBPnVgQNxt47OOjESzXPfEg==",
   "Dev": false,
   "Testers": []
 }
