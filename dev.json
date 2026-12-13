@@ -1,10 +1,10 @@
 {
-  "Version": "0.13.0.1",
-  "Notes": "• Виправлено падіння програми на запуску (0xC0000005) під час завантаження голосових команд",
-  "File": "CrewChiefUA-0.13.0.1-dev.zip",
-  "Sha256": "02f9737a82f9ed58352f08ab3e9b32e8c2acc840570c8a30476b3eb6725a10a9",
-  "Size": 1117591,
-  "Sig": "nImk3IJuysMT1Wl3cZJOiMdZ2G1IPTlZfSNaEuYErZMZtPDeolZb8X8sPQmiHvdy4DWxtWxpgRMODN2YSsD2mQ==",
+  "Version": "0.13.3.2",
+  "Notes": "• LMU: старт по класах оголошується вчасно — у мить зеленого для твого класу (раніше спізнювався на ~2 хв або не звучав)\n• LMU: рестарт гонки скидає інженера, хвилини гонки не звучать на решітці\n• LMU: межі треку — одна фраза на одне порушення\n• Мультиклас: інженер і команди називають місце в класі; у HUD і на картах — місце в класі і загальне (лише коли класів 2+)\n• LMU: час ремонту в HUD пошкоджень поки прибрано",
+  "File": "CrewChiefUA-0.13.3.2-dev.zip",
+  "Sha256": "2e7eb52b6eb4f1ce1d5573fd90f99f72dd7fce9c96cf0e5f58fc1b2740691ba7",
+  "Size": 1168804,
+  "Sig": "oNJWWtBF83F3F/+Pk4510hbfKVUr2Sd74WbhHHC8JSczolEaxCy39mFMA9B0uh3kO3RwXXZBAAbr41fB1pCcLA==",
   "Dev": true,
   "Testers": [
     "814f41d7868f9c07",
