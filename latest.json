@@ -1,10 +1,10 @@
 {
-  "Version": "0.13.4.2",
-  "Notes": "• RaceRoom: у повторі видно HUD педалей, таблиці й relative — для машини, на яку дивиться камера (вимикається в налаштуваннях HUD: «Повтор RaceRoom»)",
-  "File": "CrewChiefUA-0.13.4.2.zip",
-  "Sha256": "22f5c4bc8e02d7cc7da4ccde06a47d2b20bf6abd20a5133d4538212101bb43d5",
-  "Size": 1193183,
-  "Sig": "9o5kF1DoiFsPvRyYiYxv5KqPvJICqgFquJXkWHZEHb24bLz5OouPZLSIX7fhM/ap9l8hq0L8M6LAjYx/HoVGQA==",
+  "Version": "0.13.4.3",
+  "Notes": "• RaceRoom, повтор: графік педалей малюється, газ і гальмо видно; кермо видно лише для своєї машини (для чужих гра кута не дає)\n• Вікна HUD перейменовано: РЕЛАТІВ і СТЕНДІНГ",
+  "File": "CrewChiefUA-0.13.4.3.zip",
+  "Sha256": "53631028a6ff973dd5c84d6e81f82ca6cb61c4ad63ffc0597a27645aad8d2332",
+  "Size": 1193222,
+  "Sig": "hktByLmkEXJhXA1G7vRAxEGT9btEQyBGj8bz0drJkdGy9nTNR3a96ozwb9cnIkIlq0VVmYX3+snChoookeh93g==",
   "Dev": false,
   "Testers": []
 }
