@@ -1,10 +1,10 @@
 {
-  "Version": "0.13.4.1",
-  "Notes": "• RaceRoom: у гонках «час + 1 коло» пальне рахується з урахуванням додаткового кола\n• RaceRoom: гонка на час більше не плутається з гонкою на кола\n• RaceRoom: якщо витрату пального вимкнено, програма не просить долити пальне",
-  "File": "CrewChiefUA-0.13.4.1.zip",
-  "Sha256": "0717699221719865b3ca08fbdfc0c279d154caa05fd26459d1cc168c0a4f7e74",
-  "Size": 1193039,
-  "Sig": "SL7KekVfz4NjLBiTP6QEKu2Q34Ne8ok1cJHmbQQjypptuRNW3H+9ASKqHAVf81/qMXoJRZmh2mudp+BrHstCxA==",
+  "Version": "0.13.4.2",
+  "Notes": "• RaceRoom: у повторі видно HUD педалей, таблиці й relative — для машини, на яку дивиться камера (вимикається в налаштуваннях HUD: «Повтор RaceRoom»)",
+  "File": "CrewChiefUA-0.13.4.2.zip",
+  "Sha256": "22f5c4bc8e02d7cc7da4ccde06a47d2b20bf6abd20a5133d4538212101bb43d5",
+  "Size": 1193183,
+  "Sig": "9o5kF1DoiFsPvRyYiYxv5KqPvJICqgFquJXkWHZEHb24bLz5OouPZLSIX7fhM/ap9l8hq0L8M6LAjYx/HoVGQA==",
   "Dev": false,
   "Testers": []
 }
