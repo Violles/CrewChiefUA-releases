@@ -1,10 +1,10 @@
 {
-  "Version": "0.13.5",
-  "Notes": "• Новий HUD «Паливо»: середнє за 5 і 10 кіл, скільки долити, цілі економії, піт-вікно; у LMU — автопаливо в піт-меню і Fuel Rate із сетапу\n• Піт-вікно (ACC, RaceRoom): інженер каже, коли вікно відкривається й закривається, команда «піт вікно» і новий віджет «Піт-вікно»\n• Віджети HUD перейменовано (МОЯ БИТВА, ІНФОРМАЦІЙНА СТРІЧКА, ТАЙМІНГ, КОЛЕСА, ПРОГНОЗ ПОГОДИ, ПІТБОКС, ДЕЛЬТА), увімкнені — угорі списку\n• Вітер (LMU, ACC) у прогнозі погоди й на карті; безпечний виїзд спрощено\n• Інженер сетапу відкривається окремим вікном\n• RaceRoom: сетап можна зчитати з екрана меню гри; усі розділи сетапу розгорнуті\n• RaceRoom: свій прапор береться з профілю, а якщо його немає — з регіону Windows",
-  "File": "CrewChiefUA-0.13.5.zip",
-  "Sha256": "a4c3dfd163c34387bd892749b891e44bd5231ca450a72d8f09210cb0c72750c9",
-  "Size": 1220804,
-  "Sig": "G6ZWhoHy1oj5D6HZrJ5T/YNszYTiv0v2qD4Dx2Rj/Pozg1spmFWqUYKEBzymEFkldq7PaUc+NGgDDXQb1oqgtQ==",
+  "Version": "0.13.5.1",
+  "Notes": "• RaceRoom: читання сетапу з екрана проходить усі 5 вкладок (GENERAL, FRONT, REAR, ELECTRONICS, DRIVELINE)\n• RaceRoom: точніше розпізнавання — стабілізатор/сходження/крило з блоку SHARED, тиск шин із сетапу, а не гарячий",
+  "File": "CrewChiefUA-0.13.5.1.zip",
+  "Sha256": "5cc60e6f5db932fb53ae465a43d5c40a8fabf8ade1388b45e41768f1a2cbfa0f",
+  "Size": 1221237,
+  "Sig": "KR0ZJwKkht0atxKZjh7UtS36HTpnepGolp3gVxMu2frkj2jg7KzJA2gh6hcFmKYVR08eg6UUJqdjyURZG4XDgA==",
   "Dev": false,
   "Testers": []
 }
