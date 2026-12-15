@@ -1,10 +1,10 @@
 {
-  "Version": "0.13.5.1",
-  "Notes": "• RaceRoom: читання сетапу з екрана проходить усі 5 вкладок (GENERAL, FRONT, REAR, ELECTRONICS, DRIVELINE)\n• RaceRoom: точніше розпізнавання — стабілізатор/сходження/крило з блоку SHARED, тиск шин із сетапу, а не гарячий",
-  "File": "CrewChiefUA-0.13.5.1.zip",
-  "Sha256": "5cc60e6f5db932fb53ae465a43d5c40a8fabf8ade1388b45e41768f1a2cbfa0f",
-  "Size": 1221237,
-  "Sig": "KR0ZJwKkht0atxKZjh7UtS36HTpnepGolp3gVxMu2frkj2jg7KzJA2gh6hcFmKYVR08eg6UUJqdjyURZG4XDgA==",
+  "Version": "0.13.5.2",
+  "Notes": "• LMU, HUD «Пошкодження»: цілість як у TinyPedal — АЕРО, КУЗОВ, ПІДВ, ШИНИ у %, червоне нижче порогу\n• Новий рядок ТЕМП: чи можна їхати з пошкодженнями — НОРМА / +N с за коло / В БОКС (спершу оцінка «≈», після чистого кола — заміри)\n• Позначка, звідки вдарили (15 с після удару)\n• Кожну клітинку можна вимкнути в налаштуваннях віджета, вікно саме міняє висоту\n• Інженер після двох кіл каже «темп нормальний» або «втрачаєш N секунд»; «пора в бокс» у LMU — за замірами",
+  "File": "CrewChiefUA-0.13.5.2.zip",
+  "Sha256": "9b239956d8e510e5f2892746aa834efcf58213c981ac47c3f18c2bef84f873e1",
+  "Size": 1225677,
+  "Sig": "pmpIQMtffpkwJwjbarQK0cCc34Ld9pKGxXJR4P+4HTaSAmRVO/warD/nNVbr3jcUxIRBmGHcuVnMTlWBOAduxw==",
   "Dev": false,
   "Testers": []
 }
