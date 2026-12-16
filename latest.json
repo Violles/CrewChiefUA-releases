@@ -1,10 +1,8 @@
 {
-  "Version": "0.13.5.3",
-  "Notes": "• Обгони: «чистий обгін» і «тебе обігнали» — лише в боротьбі за позицію. Коловий, лідер, що накручує коло, і той, хто вилетів за трасу чи повзе, — без фраз\n• RaceRoom і LMU, одиночна (приватна) кваліфікація: програма впізнає машини-привиди — спотер мовчить, радар порожній, інженер не каже про аварії",
-  "File": "CrewChiefUA-0.13.5.3.zip",
-  "Sha256": "d03eb233c9dcd7a6d925fac42a13a33eb2246fc5479fc590e13fce72cd3768f0",
-  "Size": 1226684,
-  "Sig": "S9SiTTR4B/gSALhbpXsYZewfJfpnGViJ3dZnZHPXSdKnvsg1bJID2WFoVV1nppUpxaoSctYGhBSic87xu70XxA==",
-  "Dev": false,
-  "Testers": []
+  "Version": "0.13.6",
+  "Notes": "• Тестових (дев) оновлень більше немає — усі отримують одну версію, з усіма функціями\n• Виправлено: програма пропонувала «оновитися» до тієї самої версії",
+  "File": "CrewChiefUA-0.13.6.zip",
+  "Sha256": "e7f9890e28b261455ff28066e975d09b6cd8d0742047806b31a4c8eee59f7f6d",
+  "Size": 1226120,
+  "Sig": "1o/mQYpP+B64PYLKce+i3cTaaWPoQyBqH8Osx0oCtmmdttTPVea4Ujw+nMfnC8WuhbHOSaudZHhPWWjmkx1V0Q=="
 }
