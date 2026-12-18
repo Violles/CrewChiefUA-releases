@@ -1,0 +1,14 @@
+{
+  "Version": "0.13.9.1",
+  "Notes": "",
+  "File": "CrewChiefUA-0.13.9.1-dev.zip",
+  "Sha256": "017bc0abcb4655b8a97c98cddaed2606014420a24fded55e51d73e87688ae383",
+  "Size": 1368277,
+  "Sig": "vx86Q9f2r5Vtn+g7qeMvQS8nbycOXzdADxwo5fmfsh2xQX5PIju0MuhqJ+4P2d08dR+zukMuRA8PpWhunLnqvg==",
+  "Dev": true,
+  "Testers": [
+    "814f41d7868f9c07",
+    "61a1bf5c7a7e925e",
+    "898da579391f6b71"
+  ]
+}
