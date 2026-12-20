@@ -1,10 +1,10 @@
 {
-  "Version": "0.14.2.2",
-  "Notes": "• ACC: у таблиці кіл і в записі телеметрії тепер повне ім'я та прізвище пілота замість трьох букв",
-  "File": "CrewChiefUA-0.14.2.2.zip",
-  "Sha256": "77d68ed27a3537c09080f3332e2c908bc8dffe7015d444ae70c02c9f798acbc1",
-  "Size": 1247777,
-  "Sig": "keshRFaCj2xZ98LpR+Rbs2+upAheKFrQVHeut0/zO6sYlKMAgnuZEd127bGqU/EOkH0LM9rXsjyCufIYQUPYsg==",
+  "Version": "0.14.2.3",
+  "Notes": "• Попередження про машину, що стоїть чи повзе попереду: голос тепер від 15 до 100 м (було 30–300 м), віджет на HUD показує її ближче 200 м (було до 800 м)",
+  "File": "CrewChiefUA-0.14.2.3.zip",
+  "Sha256": "80aea0fefa8501f3f1582825fa4cb0f49f7e3facf393039d871d5574f5d04d82",
+  "Size": 1247850,
+  "Sig": "ogjBYo4KK8QMizwWQPfWlI9icdAtY1ZXhLZJBgV+70Q8sSs4hPDw/qiHekn++e/W4KJ9cv8Vi1NaBBhiTJxHLg==",
   "Dev": false,
   "Testers": []
 }
