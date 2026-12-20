@@ -1,10 +1,10 @@
 {
-  "Version": "0.14.2.1",
-  "Notes": "• LMU: «відпало колесо» звучить один раз (раніше зведення пошкоджень перебивало фразу, і вона повторювалась)\n• Двигун заглух від удару — інженер більше не каже «заведи двигун» і не радить заїхати в бокс",
-  "File": "CrewChiefUA-0.14.2.1.zip",
-  "Sha256": "1f382609fed9d66a8b8fd135ef20afd0b0f3cb3d6b3c3904ec4a78d30b3b08f6",
-  "Size": 1247775,
-  "Sig": "gqZovSReW0sEP76fWQaqtfsa/FHrvmK4QjW6bclt+kCSwkQCCYMh//HLESwcjDt3bjfTYhkc6QJ0UBfvLIrf+w==",
+  "Version": "0.14.2.2",
+  "Notes": "• ACC: у таблиці кіл і в записі телеметрії тепер повне ім'я та прізвище пілота замість трьох букв",
+  "File": "CrewChiefUA-0.14.2.2.zip",
+  "Sha256": "77d68ed27a3537c09080f3332e2c908bc8dffe7015d444ae70c02c9f798acbc1",
+  "Size": 1247777,
+  "Sig": "keshRFaCj2xZ98LpR+Rbs2+upAheKFrQVHeut0/zO6sYlKMAgnuZEd127bGqU/EOkH0LM9rXsjyCufIYQUPYsg==",
   "Dev": false,
   "Testers": []
 }
