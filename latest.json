@@ -1,10 +1,10 @@
 {
-  "Version": "0.14.2.5",
-  "Notes": "• LMU, старт: «приготуйся» звучить, коли час вмикати лімітатор (приблизно за 12 секунд до зеленого), і «зелений» — одразу, як його дали твоєму класу\n• LMU: інженер більше не говорить про старти інших класів",
-  "File": "CrewChiefUA-0.14.2.5.zip",
-  "Sha256": "3a826dbc0939d6337863ba97bd30f918c3b7bd815f2aac64dfcbbbd6268d3775",
-  "Size": 1254046,
-  "Sig": "tDYnhakBxsr9paWCnZ7b3LgoFexlLCDfuxSKctWWP/Gh3ak4SgGpVGgLXC7xx3z2S2bxPXNbCZrJyD0Oy7Md8A==",
+  "Version": "0.14.2.6",
+  "Notes": "• Дельта: поки в сесії немає зарахованого кола — 0.000, більше не стрибає на виїзді й прогрівальному колі\n• Практика, кваліфікація й гонка для дельти — окремі сесії\n• Прогноз кола знову працює в усіх іграх",
+  "File": "CrewChiefUA-0.14.2.6.zip",
+  "Sha256": "b8c11de3c92ad1c83bca6f9eec81d0296bff69e642c596abd63e40ceb3931121",
+  "Size": 1253874,
+  "Sig": "wLqrhsrZIPWoQXLi5WFMQ+H7X3brwnx0sZXcPBd4vh1cxosvNxpnEZXJcpGLsiXsa1mF68BwAusnoc5GsY7Sqg==",
   "Dev": false,
   "Testers": []
 }
