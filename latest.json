@@ -1,10 +1,10 @@
 {
-  "Version": "0.14.3.1",
-  "Notes": "• Пробний період тепер 30 днів замість 3\n• Місяць отримують усі без коду активації, навіть якщо пробний період уже закінчився",
-  "File": "CrewChiefUA-0.14.3.1.zip",
-  "Sha256": "ec7d6b30b2d9bc38a344c999d846bc190b4de0918c92643fc745e25da2ed52db",
-  "Size": 1282247,
-  "Sig": "YRf0WkpE8zRMDfg1PjOyxrMoF91wlrI17BfxDZedSBaqm/m4sO4C8L0yf681VqVpY5SVKPfQ41IEClHbpwVRlA==",
+  "Version": "0.14.3.2",
+  "Notes": "• Аналіз кіл, LMU: траса на карті більше не зсувається й не має зазубрених країв після проїханого кола\n• Зіпсовану карту програма складе заново сама — проїдьте 2–3 кола",
+  "File": "CrewChiefUA-0.14.3.2.zip",
+  "Sha256": "f3b6a8d89513bd30a96b4d398a932f6cd9f63b2ef27a44ef5e1aa69f1dcaead5",
+  "Size": 1283956,
+  "Sig": "VanKHBZYzIeGi17k2ZTEIW6Zq8scsB7Cn6dZ7LcCBKwvcSFlr4D44Rz49GDXk/hGIlDRuWlWw7Cqy6LXwQhf1A==",
   "Dev": false,
   "Testers": []
 }
