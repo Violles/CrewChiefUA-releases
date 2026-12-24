@@ -1,10 +1,10 @@
 {
-  "Version": "0.14.2.6",
-  "Notes": "• Дельта: поки в сесії немає зарахованого кола — 0.000, більше не стрибає на виїзді й прогрівальному колі\n• Практика, кваліфікація й гонка для дельти — окремі сесії\n• Прогноз кола знову працює в усіх іграх",
-  "File": "CrewChiefUA-0.14.2.6.zip",
-  "Sha256": "b8c11de3c92ad1c83bca6f9eec81d0296bff69e642c596abd63e40ceb3931121",
-  "Size": 1253874,
-  "Sig": "wLqrhsrZIPWoQXLi5WFMQ+H7X3brwnx0sZXcPBd4vh1cxosvNxpnEZXJcpGLsiXsa1mF68BwAusnoc5GsY7Sqg==",
+  "Version": "0.14.3",
+  "Notes": "• Аналіз кіл: видно, де і чому втрачено час, а клік по повороту наближає карту й графіки\n• Нова карта траси: асфальт, краї дороги, траєкторії кіл, точки гальмування й повного газу\n• LMU: точніша різниця в поворотах, зокрема в старих колах\n• «Ідеальне коло» з найкращих ділянок останніх 30 кіл\n• AC EVO та iRacing: кола в таблиці лідерів і в аналізі",
+  "File": "CrewChiefUA-0.14.3.zip",
+  "Sha256": "b8c32b51770814936cd91ffa6c736d9aea8adaf9c8f62223649b2c6ce1ab7523",
+  "Size": 1282189,
+  "Sig": "zLfuS/ejZvr6bZvdI1SlRHNVlv8Wr8/aryHV7wL8gsuGcKLo0YIU3pD5pif9sG6XQAVGJTBMrVxQPFGdqHtE+Q==",
   "Dev": false,
   "Testers": []
 }
