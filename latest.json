@@ -1,10 +1,10 @@
 {
-  "Version": "0.14.3",
-  "Notes": "• Аналіз кіл: видно, де і чому втрачено час, а клік по повороту наближає карту й графіки\n• Нова карта траси: асфальт, краї дороги, траєкторії кіл, точки гальмування й повного газу\n• LMU: точніша різниця в поворотах, зокрема в старих колах\n• «Ідеальне коло» з найкращих ділянок останніх 30 кіл\n• AC EVO та iRacing: кола в таблиці лідерів і в аналізі",
-  "File": "CrewChiefUA-0.14.3.zip",
-  "Sha256": "b8c32b51770814936cd91ffa6c736d9aea8adaf9c8f62223649b2c6ce1ab7523",
-  "Size": 1282189,
-  "Sig": "zLfuS/ejZvr6bZvdI1SlRHNVlv8Wr8/aryHV7wL8gsuGcKLo0YIU3pD5pif9sG6XQAVGJTBMrVxQPFGdqHtE+Q==",
+  "Version": "0.14.3.1",
+  "Notes": "• Пробний період тепер 30 днів замість 3\n• Місяць отримують усі без коду активації, навіть якщо пробний період уже закінчився",
+  "File": "CrewChiefUA-0.14.3.1.zip",
+  "Sha256": "ec7d6b30b2d9bc38a344c999d846bc190b4de0918c92643fc745e25da2ed52db",
+  "Size": 1282247,
+  "Sig": "YRf0WkpE8zRMDfg1PjOyxrMoF91wlrI17BfxDZedSBaqm/m4sO4C8L0yf681VqVpY5SVKPfQ41IEClHbpwVRlA==",
   "Dev": false,
   "Testers": []
 }
