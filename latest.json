@@ -1,10 +1,10 @@
 {
-  "Version": "0.14.3.2",
-  "Notes": "• Аналіз кіл, LMU: траса на карті більше не зсувається й не має зазубрених країв після проїханого кола\n• Зіпсовану карту програма складе заново сама — проїдьте 2–3 кола",
-  "File": "CrewChiefUA-0.14.3.2.zip",
-  "Sha256": "f3b6a8d89513bd30a96b4d398a932f6cd9f63b2ef27a44ef5e1aa69f1dcaead5",
-  "Size": 1283956,
-  "Sig": "VanKHBZYzIeGi17k2ZTEIW6Zq8scsB7Cn6dZ7LcCBKwvcSFlr4D44Rz49GDXk/hGIlDRuWlWw7Cqy6LXwQhf1A==",
+  "Version": "0.14.3.3",
+  "Notes": "• Новий HUD «ПОШКОДЖЕННЯ (ТЕКСТ)»: аеро, кузов, підвіска, шини й темп смужками, окремим вікном без малюнка машини. Для кожної смужки — своя галочка\n• Вікно спочатку вимкнене: увімкніть його в «HUD на екрані». Відсотки цілості дає лише LMU, в інших іграх — тільки «Темп»",
+  "File": "CrewChiefUA-0.14.3.3.zip",
+  "Sha256": "1673a67468a56c13478aaf9bd5bb922a8d6251edae1efbdceb8372e95e3e4275",
+  "Size": 1285272,
+  "Sig": "VMJ2TAclvPDQ5YfRGXzI0wIoY8ova24+/wEQQYMghkbt1GZPQeQ+uleVR4KrA5+z04ZAz1hSzEx8C+4A4QcsQw==",
   "Dev": false,
   "Testers": []
 }
